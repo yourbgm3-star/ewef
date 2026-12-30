@@ -1,0 +1,270 @@
+<resources>
+    <string name="app_name">E.me</string>
+    <string name="splash_tagline">Remember on time</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Bugun</string>
+    <string name="nav_calendar">Kalendar</string>
+    <string name="nav_lecture">Lecture</string>
+    <string name="nav_focus">Diqqat</string>
+    <string name="nav_settings">Sozlamalar</string>
+    <string name="action_add">Qo\'shish</string>
+
+    <!-- Theme -->
+    <string name="section_appearance">Ko\'rinish</string>
+    <string name="setting_theme">Mavzu</string>
+    <string name="theme_light">Kunduzgi</string>
+    <string name="theme_dark">Tungi</string>
+    <string name="theme_system">Avto</string>
+
+    <!-- Home -->
+    <string name="status_reliable">Ishonchli</string>
+    <string name="status_needs_setup">Ruxsat kerak</string>
+    <string name="search_placeholder">Eslatmalarni qidirish...</string>
+    <string name="search_empty">Hech narsa topilmadi</string>
+    <string name="filter_all">Hammasi</string>
+    <string name="subtitle_offline">Internetsiz ham ishlaydi</string>
+    <string name="action_later">Keyinroq</string>
+    <string name="action_move_to">ga ko\'chirish</string>
+    <string name="missed_at">da o\'tkazib yuborildi</string>
+    <string name="move_suggestion">ga ko\'chirish taklif etiladi</string>
+    <string name="empty_today_title">Bugun uchun eslatmalar yo\'q</string>
+    <string name="empty_today_subtitle">Yangi dars, topshiriq yoki imtihon qo\'shish uchun + tugmasini bosing</string>
+    <string name="section_upcoming">Kutilayotgan</string>
+    <string name="section_completed">Bajarilgan</string>
+    <string name="section_overdue">Vaqt o\'tib ketdi</string>
+    <string name="silent_mode_active_badge">Dars rejimi yoniq · Faqat bildirishnoma</string>
+    <string name="action_plus_hour">+1 soat</string>
+
+    <!-- Calendar -->
+    <string name="legend_reminder">Eslatma</string>
+    <string name="legend_exam">Imtihon</string>
+    <string name="empty_day_title">Bu kunda eslatma yo\'q</string>
+    <string name="empty_day_subtitle">Shu kunga eslatma qo\'shish uchun + tugmasini bosing</string>
+    <string name="tab_timetable">Jadval</string>
+
+    <!-- Add / Edit -->
+    <string name="title_add">Qo\'shish</string>
+    <string name="title_edit">Tahrirlash</string>
+    <string name="input_placeholder">Biokimyo, ertaga 19:00</string>
+    <string name="input_helper">Nomi va vaqtini yozing — tizim o\'zi ajratib oladi</string>
+    <string name="note_placeholder">Izoh yoki xona raqami (ixtiyoriy)</string>
+    <string name="label_date_time">Sana va vaqt</string>
+    <string name="label_not_selected">Tanlanmagan</string>
+    <string name="label_type">Turi</string>
+    <string name="type_lesson">Dars</string>
+    <string name="type_review">Takrorlash</string>
+    <string name="type_assignment">Topshiriq</string>
+    <string name="type_exam">Imtihon</string>
+    <string name="label_priority">Muhimlik</string>
+    <string name="priority_normal">Oddiy</string>
+    <string name="priority_normal_sub">Bildirishnoma</string>
+    <string name="priority_important">Muhim</string>
+    <string name="priority_important_sub">To\'liq ekran</string>
+    <string name="priority_alarm">Budilnik</string>
+    <string name="priority_alarm_sub">To\'liq ekran</string>
+    <string name="label_repeat">Takrorlanish</string>
+    <string name="repeat_once">Bir marta</string>
+    <string name="repeat_daily">Har kuni</string>
+    <string name="repeat_weekly">Hafta kunlari</string>
+    <string name="label_pre_reminder">Oldindan eslatish</string>
+    <string name="sub_pre_reminder">Imtihon va topshiriqlar uchun</string>
+    <string name="pre_7_days">7 kun oldin</string>
+    <string name="pre_3_days">3 kun oldin</string>
+    <string name="pre_1_day">1 kun oldin</string>
+    <string name="action_save">Saqlash</string>
+    <string name="action_delete">O\'chirish</string>
+    <string name="action_cancel">Bekor qilish</string>
+    <string name="action_confirm">Tasdiqlash</string>
+    <string name="delete_confirm_title">Eslatmani o\'chirish</string>
+    <string name="delete_confirm_message">Ushbu eslatmani o\'chirishni xohlaysizmi?</string>
+    <string name="quick_30m">+30 daq</string>
+    <string name="quick_1h">+1 soat</string>
+    <string name="quick_tmr_morning">Ertaga 09:00</string>
+    <string name="quick_tmr_evening">Ertaga 19:00</string>
+
+    <!-- Settings -->
+    <string name="section_sound_time">Ovoz va vaqt</string>
+    <string name="setting_quiet_hours">Tinch soatlar</string>
+    <string name="setting_time_range">Vaqt oralig\'i</string>
+    <string name="setting_silent_class">Dars vaqtida ovozsiz rejim</string>
+    <string name="setting_silent_class_sub">Dars paytida faqat bildirishnoma</string>
+    <string name="silent_active_label">Faol: Yumshoq bildirishnoma</string>
+    <string name="silent_test_ready">Tayyor · Bildirishnoma rejimi</string>
+    <string name="setting_ringtone">Rington</string>
+    <string name="ringtone_radial">Radial</string>
+    <string name="ringtone_silk">Silk</string>
+    <string name="ringtone_shelter">Shelter</string>
+    <string name="section_reliability">Ishonchlilik va ruxsatlar</string>
+    <string name="setting_offline">Internetsiz ishlash</string>
+    <string name="status_ready">Tayyor</string>
+    <string name="setting_battery">Batareya tejash</string>
+    <string name="status_unrestricted">Cheklanmagan</string>
+    <string name="status_restricted">Cheklangan</string>
+    <string name="setting_alarm_perm">Budilnik ruxsati</string>
+    <string name="setting_overlay_perm">Ilovalar ustidan ko\'rsatish</string>
+    <string name="setting_overlay_perm_sub">Budilnik boshqa ilovalar ustida ochilishi uchun</string>
+    <string name="setting_fullscreen_perm">To\'liq ekran ruxsati</string>
+    <string name="setting_fullscreen_perm_sub">Qulflangan ekranda to\'liq oyna ochilishi uchun</string>
+    <string name="status_enabled">Yoqilgan</string>
+    <string name="status_disabled">O\'chirilgan</string>
+    <string name="section_test_signal">Signalni tekshirish</string>
+    <string name="test_signal_sub">Batareya tejash va budilnik ruxsatlarini hoziroq sinab ko\'ring</string>
+    <string name="action_test_signal">Test signal</string>
+    <string name="section_contact">Aloqa</string>
+    <string name="contact_telegram">Telegram</string>
+    <string name="contact_handle">@msunnatullayev</string>
+    <string name="footer_text">E.me 1.0</string>
+    <string name="quiet_start_label">Boshlanish</string>
+    <string name="quiet_end_label">Tugash</string>
+
+    <!-- Alarm Screen -->
+    <string name="alarm_screen_title">Signal</string>
+    <string name="alarm_status_waiting">Kutilmoqda</string>
+    <string name="alarm_started">Boshladim</string>
+    <string name="alarm_snooze_later">Keyinroq eslatish</string>
+    <string name="alarm_minute_unit">daqiqa</string>
+    <string name="alarm_snooze">5 daq keyinroq</string>
+    <string name="alarm_dismiss">To\'xtatish</string>
+    <string name="alarm_complete">Bajarildi</string>
+    <string name="notification_channel_silent_name">E.me Bildirishnoma</string>
+    <string name="notification_channel_ringtone_name">E.me Rington</string>
+    <string name="notification_channel_alarm_name">E.me Budilnik</string>
+    <string name="perm_dialog_title">To\'liq ekran ruxsatini yoqing</string>
+    <string name="perm_dialog_message">Budilnik vaqti bo\'lganda boshqa ilovalar va qulflangan ekran ustidan darhol ochilishi uchun quyidagi ruxsatlarni yoqib qo\'ying.</string>
+    <string name="perm_dialog_enable">Yoqish</string>
+    <string name="perm_dialog_later">Keyinroq</string>
+
+    <!-- Focus Mode -->
+    <string name="focus_title">Diqqat</string>
+    <string name="focus_tab_timer">Taymer</string>
+    <string name="focus_tab_stats">Statistika</string>
+    <string name="focus_preset_custom">Maxsus</string>
+    <string name="focus_current_task">Joriy vazifa</string>
+    <string name="focus_free_task">Erkin diqqat</string>
+    <string name="focus_pick_task">Vazifa tanlash</string>
+    <string name="focus_custom_task_hint">Yoki vazifa nomini yozing...</string>
+    <string name="focus_reduce_distractions">Chalg\'ituvchi bildirishnomalarni kamaytirish</string>
+    <string name="focus_reduce_distractions_sub">Diqqat paytida bezovta qilmaydigan rejim yoqiladi</string>
+    <string name="focus_dnd_active">Faol: Bezovta qilmang</string>
+    <string name="focus_dnd_needs_access">Ruxsat kerak — yoqish uchun bosing</string>
+    <string name="focus_dnd_ready">Tayyor · Diqqatda avtomatik yoqiladi</string>
+    <string name="focus_start">Boshlash</string>
+    <string name="focus_pause">To\'xtatish</string>
+    <string name="focus_reset">Qayta</string>
+    <string name="focus_skip">Keyingi bosqich</string>
+    <string name="focus_save_partial">Saqlash</string>
+    <string name="focus_custom_title">Maxsus vaqt</string>
+    <string name="focus_custom_focus_label">Diqqat (daqiqa)</string>
+    <string name="focus_custom_break_label">Tanaffus (daqiqa)</string>
+    <string name="focus_custom_goal_label">Kunlik maqsad (daqiqa)</string>
+    <string name="focus_daily_goal">Bugungi maqsad</string>
+    <string name="focus_stat_today">Bugun</string>
+    <string name="focus_stat_streak">Ketma-ket</string>
+    <string name="focus_stat_total">Jami</string>
+    <string name="focus_weekly_activity">Haftalik faollik</string>
+    <string name="focus_by_task">Vazifalar bo\'yicha vaqt</string>
+    <string name="focus_recent_sessions">So\'nggi sessiyalar</string>
+    <string name="focus_empty_stats">Hali fokus sessiyalari yo\'q</string>
+    <string name="focus_empty_stats_sub">Birinchi Pomodoro sessiyangizni boshlang va natijangizni kuzating</string>
+    <string name="focus_start_from_reminder">Diqqat rejimida boshlash</string>
+
+    <!-- Lecture Recorder -->
+    <string name="lecture_title">Lecture</string>
+    <string name="lecture_subtitle">Ovozsiz avtomatik ma\'ruza yozuvi</string>
+    <string name="lecture_add_title">Yangi ma\'ruza</string>
+    <string name="lecture_edit_title">Ma\'ruzani tahrirlash</string>
+    <string name="lecture_name_placeholder">Anatomiya</string>
+    <string name="lecture_note_placeholder">Xona raqami yoki mavzu (ixtiyoriy)</string>
+    <string name="lecture_date_label">Sana</string>
+    <string name="lecture_start_time">Boshlanish vaqti</string>
+    <string name="lecture_end_time">Tugash vaqti</string>
+    <string name="lecture_duration_label">Davomiyligi</string>
+    <string name="lecture_perm_title">Mikrofon va xotira ruxsati</string>
+    <string name="lecture_perm_sub">Ma\'ruzalarni belgilangan vaqtda yozib saqlash uchun ruxsat bering</string>
+    <string name="lecture_perm_grant">Ruxsat berish</string>
+    <string name="lecture_perm_mic">Mikrofon</string>
+    <string name="lecture_perm_storage">Xotira</string>
+    <string name="lecture_perm_ready">Tayyor</string>
+    <string name="lecture_record_now">Hozir yozish</string>
+    <string name="lecture_stop_recording">To\'xtatish va saqlash</string>
+    <string name="lecture_recording_live">Yozilmoqda · Ovozsiz rejim</string>
+    <string name="lecture_section_scheduled">Rejalashtirilgan</string>
+    <string name="lecture_section_saved">Saqlangan yozuvlar</string>
+    <string name="lecture_empty_title">Ma\'ruza yozuvlari yo\'q</string>
+    <string name="lecture_empty_sub">Boshlanish va tugash vaqtini kiriting</string>
+    <string name="lecture_share">Ulashish</string>
+    <string name="lecture_invalid_time">Tugash vaqti boshlanish vaqtidan keyin bo\'lishi kerak</string>
+
+    <!-- Reliability Diagnostics -->
+    <string name="repeat_monthly">Har oy</string>
+    <string name="setting_diagnostics">Ishonchlilik diagnostikasi</string>
+    <string name="setting_diagnostics_sub">Ro\'yxatga olingan signallar va tiklash holati</string>
+    <string name="diag_title">Diagnostika</string>
+    <string name="diag_section_permissions">Tizim ruxsatlari</string>
+    <string name="diag_section_alarms">Signal holati</string>
+    <string name="diag_section_activity">So\'nggi faoliyat</string>
+    <string name="diag_section_issues">Muammoli va faol eslatmalar</string>
+    <string name="diag_section_oem">Qurilma bo\'yicha maslahat</string>
+    <string name="diag_action_restore">Barcha signallarni qayta tiklash</string>
+    <string name="diag_action_retry">Qayta urinish</string>
+    <string name="exact_perm_dialog_title">Aniq budilnik ruxsati kerak</string>
+    <string name="exact_perm_dialog_message">Eslatma belgilangan daqiqada aniq ishlashi uchun tizim sozlamalarida aniq budilnik ruxsatini yoqing. Hozircha taxminiy rejimda saqlandi.</string>
+    <string name="notif_perm_dialog_title">Bildirishnoma ruxsati o\'chirilgan</string>
+    <string name="notif_perm_dialog_message">Eslatma vaqti kelganda sizga ko\'rinishi uchun ilovaga bildirishnoma yuborish ruxsatini bering.</string>
+    <string name="open_settings">Sozlamalarni ochish</string>
+
+    <!-- Library (Kutubxona) -->
+    <string name="nav_library">Kutubxona</string>
+    <string name="library_title">Kutubxona</string>
+    <string name="library_add">Qo\'shish</string>
+    <string name="library_new_category">Yangi kategoriya</string>
+    <string name="library_rename_category">Nomini o\'zgartirish</string>
+    <string name="library_delete_category">Kategoriyani o\'chirish</string>
+    <string name="library_delete_category_msg">Ushbu kategoriya va uning ichidagi barcha elementlar o\'chiriladi. Davom etasizmi?</string>
+    <string name="library_category_name_hint">Kategoriya nomi</string>
+    <string name="library_category_created">Kategoriya yaratildi</string>
+    <string name="library_category_updated">Kategoriya yangilandi</string>
+    <string name="library_category_deleted">Kategoriya o\'chirildi</string>
+    <string name="library_item_deleted">O\'chirildi</string>
+    <string name="library_delete_item_title">O\'chirish</string>
+    <string name="library_delete_item_msg">Ushbu elementni o\'chirishni xohlaysizmi?</string>
+    <string name="library_empty_categories_title">Kategoriyalar yo\'q</string>
+    <string name="library_empty_categories_sub">Rasm, video va fayllaringizni tartibga solish uchun yangi kategoriya yarating</string>
+    <string name="library_empty_items_title">Bu kategoriya bo\'sh</string>
+    <string name="library_empty_items_sub">Rasm, video yoki fayl qo\'shish uchun Qo\'shish tugmasini bosing</string>
+    <string name="library_filter_all">Hammasi</string>
+    <string name="library_filter_photos">Rasmlar</string>
+    <string name="library_filter_videos">Videolar</string>
+    <string name="library_filter_files">Fayllar</string>
+    <string name="library_pick_media">Rasm va video</string>
+    <string name="library_pick_files">Fayl</string>
+    <string name="library_added_success">Qo\'shildi</string>
+    <string name="library_add_failed">Qo\'shib bo\'lmadi</string>
+    <string name="library_open_failed">Ochish uchun mos ilova topilmadi</string>
+    <string name="library_share">Ulashish</string>
+    <string name="library_open">Ochish</string>
+    <string name="library_search_hint">Qidirish...</string>
+
+    <!-- Share clean APK -->
+    <string name="share_app_title">Ilovani ulashish</string>
+    <string name="share_app_subtitle">Shaxsiy ma\'lumotlarsiz toza APK</string>
+    <string name="share_app_chooser_title">E.me ilovasini ulashish</string>
+    <string name="share_app_preparing">Toza APK tayyorlanmoqda...</string>
+    <string name="share_app_unavailable">Toza APK fayli topilmadi</string>
+    <string name="share_app_copy_failed">Ulashish faylini tayyorlab bo\'lmadi</string>
+    <string name="share_app_split_error">Bu o\'rnatma bo\'lingan (split) APK formatida. To\'liq o\'rnatilishi uchun rasmiy yagona APK dan foydalaning.</string>
+    <string name="share_app_no_target">Ulashish uchun mos ilova topilmadi</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+
+    <!-- Profile & Auth -->
+    <string name="section_profile">Profil</string>
+    <string name="profile_entry_title">Profil va hisob</string>
+    <string name="profile_entry_signed_out">Google orqali kirish · e.me</string>
+
+    <!-- Chat (Aloqa) -->
+    <string name="chat_title">Aloqa</string>
+    <string name="notification_channel_chat_name">E.me Xabarlar</string>
+</resources>
